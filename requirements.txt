@@ -1,0 +1,23 @@
+# DCP-DRS: Dark Channel Prior Dehazing & Restoration System
+# Requirements for running the complete project
+
+# Core Image Processing
+opencv-python==4.8.1.78
+numpy==1.24.3
+
+# Data Download and Utilities
+requests==2.31.0
+
+# Visualization and Rendering
+matplotlib==3.8.2
+Pillow==10.1.0
+
+# Web Interface
+streamlit==1.29.0
+
+# Optional: GPU acceleration (uncomment if using CUDA)
+# opencv-contrib-python==4.8.1.78
+
+# Optional: Advanced scientific computing
+# scipy==1.11.4
+# scikit-image==0.22.0
