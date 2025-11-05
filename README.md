@@ -179,7 +179,10 @@ Where $\omega$ is the dehazing strength parameter.
 ### Guided Filter Refinement
 The Guided Filter produces a smooth transmission map while preserving edges:
 
-$$\text{Refined\_t} = \text{mean}_a \cdot \text{Guide} + \text{mean}_b$$
+\[
+\text{Refined}_t = \text{mean}_a \cdot \text{Guide} + \text{mean}_b
+\]
+
 
 This eliminates halo artifacts at object boundaries.
 
